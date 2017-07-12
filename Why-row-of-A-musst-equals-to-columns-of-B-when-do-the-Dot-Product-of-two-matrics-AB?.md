@@ -26,7 +26,7 @@ which make the rows of P (matric/vector/dot) equals to columns of subspace T
 ###[四个基本子空间] [23:35](http://open.163.com/movie/2010/11/D/T/M6V0BQC4M_M6V2ADFDT.html)
 
 find pivots of A[1 2 3 1; 1 1 2 1; 1 2 3 1] 
-do row reduction and get P[1 0 1 1; 0 1 1 0; 0 0 0 0]
-Herre afeter doing row reduction, row space of P remind the same with A
+do row reduction and get R[1 0 1 1; 0 1 1 0; 0 0 0 0]
+Herre afeter doing row reduction, row space of R remind the same with A
 but Column Space of P is DIFFERENT from A.
 
