@@ -30,3 +30,5 @@ do row reduction and get R[1 0 1 1; 0 1 1 0; 0 0 0 0]
 Herre afeter doing row reduction, row space of R remind the same with A
 but Column Space of P is DIFFERENT from A.
 
+## [矩阵空间、秩1矩阵和小世界图][23:50](http://open.163.com/movie/2010/11/2/T/M6V0BQC4M_M6V2AJS2T.html)
+dim(ColSpace(A))=rank(A)=dim(RowSpace(A))=dim(ColSpace(Trans(A)))
