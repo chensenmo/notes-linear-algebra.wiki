@@ -32,3 +32,7 @@ but Column Space of P is DIFFERENT from A.
 
 ## [矩阵空间、秩1矩阵和小世界图][23:50](http://open.163.com/movie/2010/11/2/T/M6V0BQC4M_M6V2AJS2T.html)
 dim(ColSpace(A))=rank(A)=dim(RowSpace(A))=dim(ColSpace(Trans(A)))
+
+
+## [Matrics Arithmetic] Rewrite Ax = lambda*x as (A-lambdaI)x = 0 ??
+(A-lambdaI) is a matrict ???
