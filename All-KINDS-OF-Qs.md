@@ -34,5 +34,7 @@ but Column Space of P is DIFFERENT from A.
 dim(ColSpace(A))=rank(A)=dim(RowSpace(A))=dim(ColSpace(Trans(A)))
 
 
-## [Matrics Arithmetic] Rewrite Ax = lambda*x as (A-lambdaI)x = 0 ??
-(A-lambdaI) is a matrict ???
+## [Matrics Arithmetic] Rewrite Ax = λx as (A-λI)x = 0 ??
+(A-λI) is a matrict ???
+
+Solved: IF Ax=λx then (A + kI)x= λx + kx. [accroding to big formula of matric multiplication] 
